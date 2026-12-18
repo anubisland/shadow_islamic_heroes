@@ -1,7 +1,7 @@
 {
   "name": "أبطال في الظل - سِيَرُ الجُنُودِ المَجْهُولِينَ",
   "short_name": "أبطال في الظل",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0d1b2a",
